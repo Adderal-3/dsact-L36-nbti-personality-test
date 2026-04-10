@@ -1,0 +1,17 @@
+.env
+node_modules
+a19-*
+dsact-*
+*.backup
+*.log
+*.error
+*.warn
+*.info
+*.debug
+*.trace
+*.span
+*.span_context
+*.span_context_kv
+*.span_context_kv_list
+dist
+dist.zip
